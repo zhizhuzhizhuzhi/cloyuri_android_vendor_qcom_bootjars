@@ -1,0 +1,27 @@
+{
+  "path": "vendor/qcom/bootjars",
+  "repository": "cloyuri_android_vendor_qcom_bootjars",
+  "source_revision": "694e9932f763483872df1a5430a2de93b5272368",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [
+    {
+      "path": "proprietary/system/framework/QPerformance.jar",
+      "git_blob": "eca669581382e093a9d32c6580e51c3affccbeb7",
+      "size": 31953,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/system/framework/UxPerformance.jar",
+      "git_blob": "b4cc0cd5e6f425107ba322cde4f1379ba8aaf52f",
+      "size": 14445,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proprietary/system/framework/WfdCommon.jar",
+      "git_blob": "8a7efeb1c0d5d304eee441125e600e40a6ca8994",
+      "size": 107489,
+      "reason": "external prebuilt dependency"
+    }
+  ],
+  "verified_upstream_test_keys": []
+}

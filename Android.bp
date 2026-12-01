@@ -1,0 +1,25 @@
+// Vendor boot libraries exported to the platform namespace.
+
+dex_import {
+    name: "QPerformance",
+    owner: "qcom",
+    jars: [
+        "proprietary/system/framework/QPerformance.jar",
+    ],
+}
+
+dex_import {
+    name: "UxPerformance",
+    owner: "qcom",
+    jars: [
+        "proprietary/system/framework/UxPerformance.jar",
+    ],
+}
+
+dex_import {
+    name: "WfdCommon",
+    owner: "qcom",
+    jars: [
+        "proprietary/system/framework/WfdCommon.jar",
+    ],
+}
