@@ -1,25 +1,39 @@
-// Vendor boot libraries exported to the platform namespace.
-
+// Product-selected boot libraries; defaults preserve the common ROM inputs.
+filegroup {
+    name: "cloyuri_QPerformance_jar",
+    srcs: select(soong_config_variable("cloyuri_bootjars", "qperformance"), {
+        any @ jar: [jar],
+        default: ["proprietary/system/framework/QPerformance.jar"],
+    }),
+}
 dex_import {
     name: "QPerformance",
     owner: "qcom",
-    jars: [
-        "proprietary/system/framework/QPerformance.jar",
-    ],
+    jars: [":cloyuri_QPerformance_jar"],
 }
 
+filegroup {
+    name: "cloyuri_UxPerformance_jar",
+    srcs: select(soong_config_variable("cloyuri_bootjars", "uxperformance"), {
+        any @ jar: [jar],
+        default: ["proprietary/system/framework/UxPerformance.jar"],
+    }),
+}
 dex_import {
     name: "UxPerformance",
     owner: "qcom",
-    jars: [
-        "proprietary/system/framework/UxPerformance.jar",
-    ],
+    jars: [":cloyuri_UxPerformance_jar"],
 }
 
+filegroup {
+    name: "cloyuri_WfdCommon_jar",
+    srcs: select(soong_config_variable("cloyuri_bootjars", "wfdcommon"), {
+        any @ jar: [jar],
+        default: ["proprietary/system/framework/WfdCommon.jar"],
+    }),
+}
 dex_import {
     name: "WfdCommon",
     owner: "qcom",
-    jars: [
-        "proprietary/system/framework/WfdCommon.jar",
-    ],
+    jars: [":cloyuri_WfdCommon_jar"],
 }
